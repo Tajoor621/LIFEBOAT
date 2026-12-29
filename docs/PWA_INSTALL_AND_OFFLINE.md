@@ -11,10 +11,16 @@ The repository root is published at the GitHub Pages project URL `https://tajoor
 
 ## Offline and privacy boundary
 
-The service worker caches only the static PWA shell (HTML, CSS, JavaScript, manifest and public icon). It does not cache API requests, navigations to external origins, contacts, VCF exports, backup payloads, credentials or encryption keys. There is no background sync or push subscription. Offline availability means only that this static information shell can open; it does not mean backup, restore or cloud synchronization is available offline.
+The service worker caches only the static PWA shell (HTML, CSS, JavaScript, manifest and public icon). It does not cache API requests, navigations to external origins, contacts, VCF exports, backup payloads, credentials or encryption keys. There is no background sync or push subscription. After the first successful cache installation, the web app supports offline backup and restore for individual files up to 50 MiB. Checklist flags persist in browser local storage. No cloud synchronization is provided.
 
 The service worker uses a versioned cache and removes obsolete LIFEBOAT shell caches during activation. A new deployment takes effect when the browser activates the updated worker. Users can close old tabs or reload after the update.
 
 ## Android identity and APK installation
 
 The native Android application ID is `com.tajoor621.lifeboat`. It is separate from the PWA manifest ID and from the GitHub repository name. The APK workflow validates package metadata, alignment and signature, and installs/launches the APK on an Android emulator before artifact publication. The current debug APK remains a test build. A stable production signing key must be stored as protected GitHub Actions secrets before release APKs can support reliable upgrades across CI runs; never commit a keystore or passwords to the repository.
+
+## Web file backups
+
+Choose a file and enter a unique passphrase twice. Download the encrypted .lifeboat file and store it independently of the original device. Keep the passphrase separately. Lost passphrases cannot be recovered. Verify the saved backup with Restore and open the downloaded plaintext copy before relying on it. Downloads remain on disk until you remove them.
+
+The web-only LFB1 format uses PBKDF2-SHA256 (600,000 iterations, random 16-byte salt) and AES-256-GCM (random 12-byte IV, 128-bit tag). The four ASCII version bytes are authenticated as additional data. The encrypted payload includes a two-byte big-endian filename length, UTF-8 filename and raw file contents. File size is visible. This format is independent of Android and vault backups.

@@ -28,26 +28,48 @@
     <section class="hero">
       <p class="eyebrow">BACKUP • RECOVER • BE READY</p>
       <h1>Your data.<br><span>Your control.</span></h1>
-      <p class="lead">Prepare before device loss. Understand what is genuinely recoverable. Restore only from verified backups.</p>
+      <p class="lead">Encrypt a file on this device or open a LIFEBOAT web backup. Your files and passphrase stay in your browser.</p>
       <div class="actions">
-        <a class="primary" href="#prepare">Prepare your recovery plan</a>
-        <a class="secondary" href="https://github.com/Tajoor621/LIFEBOAT/actions/workflows/android-agent.yml">Android APK builds ↗</a>
+        <a class="primary" href="#backup">Back up a file</a>
+        <a class="secondary" href="#restore">Restore a file</a>
+        <a href="#prepare">Recovery plan</a>
+        <button class="secondary" id="install" hidden>Install LIFEBOAT</button>
       </div>
     </section>
-    <section class="grid" aria-label="LIFEBOAT principles">
-      <article><span class="number">01</span><h2>Owner consent</h2><p>Collection is visible, explicitly authorized and limited to permissions you grant.</p></article>
-      <article><span class="number">02</span><h2>Honest recovery</h2><p>No invented scans or promises. Recovery depends on what was backed up and can be verified.</p></article>
-      <article><span class="number">03</span><h2>Privacy first</h2><p>This web shell stores only its static interface for offline access. It does not collect contacts or backup data.</p></article>
-    </section>
+    <div class="grid">
+      <form class="notice" id="backup">
+        <span class="number">01 / BACKUP</span>
+        <h2>Encrypt a file</h2>
+        <p>One file up to 50 MiB. Keep your unique passphrase separately. It cannot be reset.</p>
+        <label>Original file<input type="file" name="source" required></label>
+        <label>Passphrase (12+ characters)<input type="password" name="secret" minlength="12" autocomplete="new-password" required></label>
+        <label>Repeat passphrase<input type="password" name="repeat" autocomplete="new-password" required></label>
+        <button class="primary">Create backup</button>
+        <output role="status"></output>
+      </form>
+      <form class="notice" id="restore">
+        <span class="number">02 / RESTORE</span>
+        <h2>Verify and restore</h2>
+        <p>Choose a .lifeboat file created here. Only open files from sources you trust.</p>
+        <label>Web backup<input type="file" name="source" accept=".lifeboat" required></label>
+        <label>Passphrase<input type="password" name="secret" autocomplete="current-password" required></label>
+        <button class="primary">Verify backup</button>
+        <output role="status"></output>
+      </form>
+    </div>
     <section class="notice" id="prepare">
-      <h2>Prepare before device loss</h2>
-      <p>Keep independent copies of important information, protect account recovery methods, and verify that backups can actually be opened. LIFEBOAT features are limited to the sources and permissions currently implemented in the Android app.</p>
+      <h2>Recovery plan · <span id="count"></span></h2>
+      <p id="storage">Only checklist progress is saved in this browser.</p>
+      <label><input type="checkbox"> Save a backup somewhere independent of this device.</label>
+      <label><input type="checkbox"> Store the passphrase in a separate secure location.</label>
+      <label><input type="checkbox"> Restore the saved copy and check its contents.</label>
+      <label><input type="checkbox"> Check that you can access account recovery methods.</label>
     </section>
     <section class="notice" id="safety">
       <h2>Know the limits</h2>
-      <p>If a device is lost and no independent backup exists, local-only data may be unrecoverable. LIFEBOAT does not bypass locks, encryption, account security, FRP, Activation Lock or device management. The web shell does not upload or collect personal backup data.</p>
+      <p>If a device is lost and no independent backup exists, local-only data may be unrecoverable. LIFEBOAT does not bypass locks, encryption, account security, FRP, Activation Lock or device management. Web backups are separate from the Android app and do not include other device data.</p>
     </section>
-    <footer><span>© LIFEBOAT</span><span id="app-version">Web shell · v1.2.0</span><a href="https://github.com/Tajoor621/LIFEBOAT">Source & documentation ↗</a></footer>
+    <footer><span>© LIFEBOAT</span><span id="app-version">Web · v1.3.0</span><a href="https://github.com/Tajoor621/LIFEBOAT/actions/workflows/android-agent.yml">Android APK builds ↗</a><a href="https://github.com/Tajoor621/LIFEBOAT">Source & documentation ↗</a></footer>
   </main>
   <script src="/LIFEBOAT/pwa.js" defer></script>
   <script>

@@ -10,7 +10,7 @@ The native Android application ID is `com.tajoor621.lifeboat`. The PWA manifest 
 
 **Signing:** CI debug APKs are test builds. GitHub-hosted runners generate a debug signing key for each fresh runner. A persistent production signing key must be supplied through protected GitHub Actions secrets before release APKs can support reliable upgrades across CI runs. Never commit a keystore or passwords.
 
-**Offline privacy:** the service worker caches only the public static app shell. It does not cache contacts, VCF exports, backup payloads, API responses, credentials or encryption keys. Offline shell access is not offline backup or restore capability. See [PWA installation and offline model](docs/PWA_INSTALL_AND_OFFLINE.md).
+**Offline privacy:** the service worker caches only the public static app shell. It does not cache contacts, VCF exports, backup payloads, API responses, credentials or encryption keys. Once cached, the web app can encrypt and restore individual files offline. Only checklist flags persist in local storage. See [PWA installation and offline model](docs/PWA_INSTALL_AND_OFFLINE.md).
 
 **Honest, owner-controlled device backup, recovery, and loss response.**
 

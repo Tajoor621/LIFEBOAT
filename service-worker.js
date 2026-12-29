@@ -1,7 +1,7 @@
 /* LIFEBOAT static web shell. Never cache private records or API responses. */
 "use strict";
 const CACHE_PREFIX = "lifeboat-shell-";
-const CACHE_NAME = CACHE_PREFIX + "v1.2.0";
+const CACHE_NAME = CACHE_PREFIX + "v1.3.0";
 const BASE = new URL("/LIFEBOAT/", self.location.origin);
 const SHELL = [
   new URL("index.html", BASE).href,
@@ -38,6 +38,10 @@ self.addEventListener("fetch", event => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== "GET" || url.origin !== self.location.origin || !url.pathname.startsWith("/LIFEBOAT/")) return;
+  if (url.href === BASE.href) {
+    event.respondWith(caches.match(SHELL[0]).then(page => page || fetch(request)));
+    return;
+  }
   if (SHELL.includes(url.href)) {
     event.respondWith((async () => {
       const cached = await caches.match(request);
