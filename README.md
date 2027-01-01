@@ -41,6 +41,8 @@ LIFEBOAT helps people preserve data before device loss, assess what is genuinely
 13. P7 — Rehydration, restore rehearsal, scheduler, and documentation.
 
 ## Current implementation
+- `ashore/`: browser backup desk. Seal owner-selected files (or an official Google / Apple / Microsoft export) into an encrypted `.ashore` kit, then restore every file as one zip on another device. No mail password is collected, and a locked phone is not reached.
+
 - `decision-engine/`: four-state evidence-based recoverability evaluator.
 - `core-crypto/`: XChaCha20-Poly1305 envelopes, Argon2id key derivation, dual passphrase/recovery-code vault-key wrapping, keyed BLAKE3 object identifiers, Ed25519 signing/strict verification, versioned snapshot manifests, and a scratch restore-rehearsal verifier.
 - `vault/`: local immutable ciphertext storage plus an Axum HTTP API with pre-body per-device bearer authentication, route-level body limits, versioned active/previous token digests, per-device rate/storage limits, immutable object and manifest writes, digest-verified reads, and persistent resumable chunk uploads.
