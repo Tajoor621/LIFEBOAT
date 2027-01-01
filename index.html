@@ -3,37 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#081226">
+  <meta name="theme-color" content="#10140f">
   <meta name="color-scheme" content="dark light">
-  <meta name="application-name" content="LIFEBOAT">
-  <meta name="description" content="LIFEBOAT — owner-controlled backup, recovery and loss response.">
+  <meta name="application-name" content="Ashore">
+  <meta name="description" content="Ashore — owner-controlled backup, recovery and loss response.">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="LIFEBOAT">
+  <meta name="apple-mobile-web-app-title" content="Ashore">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="manifest" href="/LIFEBOAT/manifest.webmanifest">
   
   <link rel="icon" href="/LIFEBOAT/assets/branding/lifeboat-pwa-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/LIFEBOAT/assets/branding/lifeboat-apple-touch-icon-180.png">
 
   <link rel="stylesheet" href="/LIFEBOAT/pwa.css">
-  <title>LIFEBOAT — Backup • Recover • Be Ready</title>
+  <title>Ashore — Backup • Recover • Be Ready</title>
 </head>
 <body>
   <main class="shell">
     <header class="topbar">
       <img src="/LIFEBOAT/assets/branding/lifeboat-mark.svg" alt="" width="48" height="48">
-      <div><p class="eyebrow">OWNER-CONTROLLED RESILIENCE</p><strong>LIFEBOAT</strong></div>
+      <div><p class="eyebrow">OWNER-CONTROLLED RESILIENCE</p><strong>Ashore</strong></div>
       <span id="network" class="status" role="status">Checking connection…</span>
     </header>
     <section class="hero">
       <p class="eyebrow">BACKUP • RECOVER • BE READY</p>
       <h1>Your data.<br><span>Your control.</span></h1>
-      <p class="lead">Encrypt a file on this device or open a LIFEBOAT web backup. Your files and passphrase stay in your browser.</p>
+      <p class="lead">Encrypt a file on this device or open an Ashore web backup. Your files and passphrase stay in your browser.</p>
       <div class="actions">
         <a class="primary" href="#backup">Back up a file</a>
         <a class="secondary" href="#restore">Restore a file</a>
         <a href="#prepare">Recovery plan</a>
-        <button class="secondary" id="install" hidden>Install LIFEBOAT</button>
+        <button class="secondary" id="install" hidden>Install Ashore</button>
       </div>
     </section>
     <div class="grid">
@@ -67,9 +68,9 @@
     </section>
     <section class="notice" id="safety">
       <h2>Know the limits</h2>
-      <p>If a device is lost and no independent backup exists, local-only data may be unrecoverable. LIFEBOAT does not bypass locks, encryption, account security, FRP, Activation Lock or device management. Web backups are separate from the Android app and do not include other device data.</p>
+      <p>If a device is lost and no independent backup exists, local-only data may be unrecoverable. Ashore does not bypass locks, encryption, account security, FRP, Activation Lock or device management. Web backups are separate from the Android app and do not include other device data.</p>
     </section>
-    <footer><span>© LIFEBOAT</span><span id="app-version">Web · v1.3.0</span><a href="https://github.com/Tajoor621/LIFEBOAT/actions/workflows/android-agent.yml">Android APK builds ↗</a><a href="https://github.com/Tajoor621/LIFEBOAT">Source & documentation ↗</a></footer>
+    <footer><span>© Ashore</span><span id="app-version">Web · v1.4.0</span><a href="https://github.com/Tajoor621/LIFEBOAT/actions/workflows/android-agent.yml">Android APK builds ↗</a><a href="https://github.com/Tajoor621/LIFEBOAT">Source & documentation ↗</a></footer>
   </main>
   <script src="/LIFEBOAT/pwa.js" defer></script>
   <script>
@@ -78,7 +79,7 @@
         navigator.serviceWorker.register("/LIFEBOAT/service-worker.js", {
           scope: "/LIFEBOAT/",
           updateViaCache: "none"
-        }).catch(error => console.error("LIFEBOAT offline support could not be registered.", error));
+        }).catch(error => console.error("Ashore offline support could not be registered.", error));
       });
     }
   </script>

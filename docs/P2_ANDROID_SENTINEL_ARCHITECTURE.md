@@ -4,7 +4,7 @@ Status: P2.0 foundation; implementation is intentionally limited to a visible, p
 
 ## Objective
 
-Build an owner-operated Android agent that can create an evidence-bearing local snapshot, encrypt data on-device, and later upload resumable ciphertext to the LIFEBOAT vault. Every data class is independently scoped and reported. The agent must never imply that a permission, provider, or backup exists when it has not been verified.
+Build an owner-operated Android agent that can create an evidence-bearing local snapshot, encrypt data on-device, and later upload resumable ciphertext to the Ashore vault. Every data class is independently scoped and reported. The agent must never imply that a permission, provider, or backup exists when it has not been verified.
 
 ## P2 sequencing
 

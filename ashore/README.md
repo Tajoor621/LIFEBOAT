@@ -1,6 +1,6 @@
 # Ashore
 
-Browser backup desk for LIFEBOAT. Nothing is uploaded. The kit stays on the device that sealed it, and the `.ashore` file is what you move to the other device.
+Browser backup desk for Ashore. Nothing is uploaded. The kit stays on the device that sealed it, and the `.ashore` file is what you move to the other device.
 
 ## What it does
 

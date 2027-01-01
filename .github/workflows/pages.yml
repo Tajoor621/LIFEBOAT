@@ -1,4 +1,4 @@
-name: Deploy LIFEBOAT PWA
+name: Deploy Ashore PWA
 on:
   push:
     branches: [main]
@@ -50,7 +50,7 @@ jobs:
           size = 512
           data = cairosvg.svg2png(bytestring=source, output_width=size, output_height=size)
           artwork = Image.open(io.BytesIO(data)).convert("RGBA").resize((388,388), Image.Resampling.LANCZOS)
-          maskable = Image.new("RGBA", (size,size), (8,18,38,255))
+          maskable = Image.new("RGBA", (size,size), (16,20,15,255))
           maskable.alpha_composite(artwork, (62,62))
           maskable.save(branding / "lifeboat-icon-maskable-512.png", format="PNG", optimize=True)
           out = root / "screenshots"
@@ -59,7 +59,7 @@ jobs:
               svg = out / (stem + ".svg")
               png = out / (stem + ".png")
               cairosvg.svg2png(url=str(svg), write_to=str(png))
-          print("Generated all LIFEBOAT PWA raster assets.")
+          print("Generated all Ashore PWA raster assets.")
           PY
       - name: Validate manifest, PNG CRCs, dimensions, shortcuts and offline shell
         run: |
@@ -67,7 +67,7 @@ jobs:
           import json, struct, zlib
           from pathlib import Path
           m = json.loads(Path("manifest.webmanifest").read_text())
-          assert m["name"].startswith("LIFEBOAT") and m["short_name"] == "LIFEBOAT"
+          assert m["name"].startswith("Ashore") and m["short_name"] == "Ashore"
           assert m["id"] == "/LIFEBOAT/" and m["start_url"] == "/LIFEBOAT/" and m["scope"] == "/LIFEBOAT/"
           assert m["display"] == "standalone" and "standalone" in m["display_override"]
           assert m["lang"] == "en" and m["dir"] == "ltr" and m["prefer_related_applications"] is False

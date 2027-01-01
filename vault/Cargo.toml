@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
 license = "AGPL-3.0-or-later"
-description = "Immutable local ciphertext storage and authenticated LIFEBOAT vault API"
+description = "Immutable local ciphertext storage and authenticated Ashore vault API"
 
 [dependencies]
 axum = { version = "0.8.9", features = ["http1", "tokio"] }

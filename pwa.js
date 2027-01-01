@@ -59,7 +59,7 @@ async function transform(file, password, encrypt) {
   if (file.size > limit + (encrypt ? 0 : 1074)) throw Error("File exceeds the size limit.");
   const data = new Uint8Array(await file.arrayBuffer());
   if (!encrypt && (data.length < 51 || !magic.every((v,i) => data[i] === v))) {
-    throw Error("Choose a valid LIFEBOAT web backup.");
+    throw Error("Choose a valid Ashore web backup.");
   }
   const salt = encrypt ? crypto.getRandomValues(new Uint8Array(16)) : data.slice(4,20);
   const iv = encrypt ? crypto.getRandomValues(new Uint8Array(12)) : data.slice(20,32);
@@ -101,7 +101,7 @@ for (const form of document.forms) {
     event.preventDefault();
     clearResult();
     if (!window.crypto?.subtle) {
-      output.textContent = "Open LIFEBOAT over HTTPS in a browser with Web Crypto.";
+      output.textContent = "Open Ashore over HTTPS in a browser with Web Crypto.";
       return;
     }
     if (encrypt && (secret.value.trim().length < 12 || secret.value !== repeat.value)) {

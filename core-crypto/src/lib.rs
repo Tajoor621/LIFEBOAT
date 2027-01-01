@@ -1,4 +1,4 @@
-//! LIFEBOAT client-side cryptographic building blocks.
+//! Ashore client-side cryptographic building blocks.
 //!
 //! This crate is an implementation foundation, not a completed security review.
 //! Callers must protect passphrases, keys, and plaintext at their boundaries.

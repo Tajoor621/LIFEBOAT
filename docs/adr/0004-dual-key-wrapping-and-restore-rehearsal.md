@@ -5,7 +5,7 @@
 
 ## Context
 
-A backup is not recoverable if the only device-held key is lost. A single passphrase-derived wrapping path is also fragile: forgotten passphrases can strand otherwise intact ciphertext. LIFEBOAT needs an offline recovery route that does not give the server access to the vault master key. The project also needs a repeatable way to prove that selected backup content can actually be decrypted and restored, rather than treating uploaded bytes as proof of recoverability.
+A backup is not recoverable if the only device-held key is lost. A single passphrase-derived wrapping path is also fragile: forgotten passphrases can strand otherwise intact ciphertext. Ashore needs an offline recovery route that does not give the server access to the vault master key. The project also needs a repeatable way to prove that selected backup content can actually be decrypted and restored, rather than treating uploaded bytes as proof of recoverability.
 
 ## Decision
 

@@ -1,7 +1,7 @@
 {
   "id": "/LIFEBOAT/",
-  "name": "LIFEBOAT — Backup, Recover, Be Ready",
-  "short_name": "LIFEBOAT",
+  "name": "Ashore — Backup, Recover, Be Ready",
+  "short_name": "Ashore",
   "description": "Owner-controlled backup, recovery and loss response. Prepare before device loss, understand what is recoverable, and restore only from verified backups.",
   "lang": "en",
   "dir": "ltr",
@@ -13,8 +13,8 @@
     "minimal-ui"
   ],
   "orientation": "any",
-  "background_color": "#081226",
-  "theme_color": "#081226",
+  "background_color": "#10140f",
+  "theme_color": "#10140f",
   "categories": [
     "utilities",
     "productivity",
@@ -59,14 +59,14 @@
       "sizes": "540x960",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "LIFEBOAT mobile home screen"
+      "label": "Ashore mobile home screen"
     },
     {
       "src": "/LIFEBOAT/screenshots/lifeboat-desktop.png",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "LIFEBOAT desktop home screen"
+      "label": "Ashore desktop home screen"
     }
   ],
   "shortcuts": [
@@ -86,7 +86,7 @@
     {
       "name": "Safety and limits",
       "short_name": "Safety",
-      "description": "Review LIFEBOAT privacy boundaries and recovery limitations.",
+      "description": "Review Ashore privacy boundaries and recovery limitations.",
       "url": "/LIFEBOAT/#safety",
       "icons": [
         {

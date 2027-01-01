@@ -1,4 +1,4 @@
-# LIFEBOAT threat model
+# Ashore threat model
 
 Status: P0 baseline. Security objective: preserve owner data while minimizing disclosure, preventing unauthorized commands, and avoiding false recovery or wipe claims.
 

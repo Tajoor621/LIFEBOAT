@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
 license = "MIT"
-description = "Client-side cryptographic primitives and encrypted snapshot manifest format for LIFEBOAT"
+description = "Client-side cryptographic primitives and encrypted snapshot manifest format for Ashore"
 
 [dependencies]
 argon2 = "0.6"

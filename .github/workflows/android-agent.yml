@@ -73,7 +73,7 @@ jobs:
           APK="android-agent/app/build/outputs/apk/debug/app-debug.apk"
           sha256sum "$APK" | tee android-agent/app/build/outputs/apk/debug/app-debug.apk.sha256
           {
-            echo "## LIFEBOAT Android debug APK"
+            echo "## Ashore Android debug APK"
             echo ""
             echo "- Commit: `$GITHUB_SHA`"
             echo "- Package: `com.tajoor621.lifeboat`"

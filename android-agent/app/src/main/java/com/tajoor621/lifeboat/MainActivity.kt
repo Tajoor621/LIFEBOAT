@@ -39,12 +39,12 @@ class MainActivity : Activity() {
         val page = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(28, 32, 28, 32) }
         page.addView(ImageView(this).apply {
             setImageResource(R.drawable.ic_lifeboat_mark)
-            contentDescription = "LIFEBOAT shield and rescue mark"
+            contentDescription = "Ashore mark"
             scaleType = ImageView.ScaleType.FIT_CENTER
             layoutParams = LinearLayout.LayoutParams(112, 112).apply { gravity = android.view.Gravity.CENTER_HORIZONTAL }
         })
         page.addView(TextView(this).apply {
-            text = "LIFEBOAT"
+            text = "Ashore"
             textSize = 28f
             setTextColor(android.graphics.Color.rgb(16, 105, 190))
             gravity = android.view.Gravity.CENTER_HORIZONTAL
@@ -185,7 +185,7 @@ class MainActivity : Activity() {
                     status.text = "Snapshot ready: ${evidence.exportedContactCount} vCards from ${evidence.providerContactCount} provider contacts; ${evidence.outputBytes} bytes. Choose where to save the VCF."
                     val intent = Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
                         addCategory(Intent.CATEGORY_OPENABLE); type = "text/vcard"
-                        putExtra(Intent.EXTRA_TITLE, "LIFEBOAT-contacts.vcf")
+                        putExtra(Intent.EXTRA_TITLE, "Ashore-contacts.vcf")
                     }
                     startActivityForResult(intent, REQUEST_CREATE_DOCUMENT)
                 }

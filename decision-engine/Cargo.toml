@@ -3,7 +3,7 @@ name = "lifeboat-decision-engine"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-description = "Evidence-based, per-data-class recoverability decisions for LIFEBOAT"
+description = "Evidence-based, per-data-class recoverability decisions for Ashore"
 
 [lib]
 name = "lifeboat_decision_engine"

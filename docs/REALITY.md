@@ -43,7 +43,7 @@ Status: P0 baseline, 2026-11-20. API availability is not equivalent to permissio
 
 ## Third-party apps and providers
 
-WhatsApp recovery is limited to owner-provided, legitimately accessible backups and official restore mechanisms. LIFEBOAT does not bypass end-to-end encryption or arbitrary app sandboxes. Samsung Cloud, OneDrive, Dropbox, Nextcloud, and Immich each require documented API scopes, authentication, quotas, terms, and manual fallback. No scraping private web interfaces or storing provider passwords.
+WhatsApp recovery is limited to owner-provided, legitimately accessible backups and official restore mechanisms. Ashore does not bypass end-to-end encryption or arbitrary app sandboxes. Samsung Cloud, OneDrive, Dropbox, Nextcloud, and Immich each require documented API scopes, authentication, quotas, terms, and manual fallback. No scraping private web interfaces or storing provider passwords.
 
 ## Status semantics
 

@@ -1,4 +1,4 @@
-# LIFEBOAT Vault API — P1.2 / P1.6
+# Ashore Vault API — P1.2 / P1.6
 
 This is an authenticated transport boundary for **already encrypted** objects. It is not a production-ready public Internet service.
 

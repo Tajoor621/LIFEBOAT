@@ -1,4 +1,4 @@
-# LIFEBOAT Recovery Kit — P1.4
+# Ashore Recovery Kit — P1.4
 
 Status: version-1 implementation draft. This is not yet a stable cross-platform interoperability contract.
 
@@ -56,4 +56,4 @@ A successful report is evidence only for the selected snapshot items and validat
 - A restore orchestration layer that fetches ciphertext, authenticates/decrypts it, restores original metadata and relationships, and emits signed evidence.
 - Independent cryptographic and application security review.
 
-Do not claim LIFEBOAT can recover data for which no valid backup or independent source exists.
+Do not claim Ashore can recover data for which no valid backup or independent source exists.

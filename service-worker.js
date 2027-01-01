@@ -1,7 +1,7 @@
-/* LIFEBOAT static web shell. Never cache private records or API responses. */
+/* Ashore static web shell. Never cache private records or API responses. */
 "use strict";
 const CACHE_PREFIX = "lifeboat-shell-";
-const CACHE_NAME = CACHE_PREFIX + "v1.3.0";
+const CACHE_NAME = CACHE_PREFIX + "v1.4.0";
 const BASE = new URL("/LIFEBOAT/", self.location.origin);
 const SHELL = [
   new URL("index.html", BASE).href,

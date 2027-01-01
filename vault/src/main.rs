@@ -121,7 +121,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let app = build_router(state);
 
     let listener = tokio::net::TcpListener::bind(bind).await?;
-    tracing::info!(%bind, "LIFEBOAT vault API listening");
+    tracing::info!(%bind, "Ashore vault API listening");
     axum::serve(listener, app)
         .with_graceful_shutdown(async {
             let _ = tokio::signal::ctrl_c().await;

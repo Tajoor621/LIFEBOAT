@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    // Stable app identity: package ID follows the LIFEBOAT product name.
+    // Display name is Ashore. Package ID stays com.tajoor621.lifeboat so installed apps keep upgrading.
     namespace = "com.tajoor621.lifeboat"
     compileSdk = 35
     compileOptions {
